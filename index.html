@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreya Dubey | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(15,23,42,0.95);
+backdrop-filter:blur(10px);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 8% 50px;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.hero img{
+width:320px;
+height:320px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid #38bdf8;
+box-shadow:0 0 30px rgba(56,189,248,.5);
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero-text h2{
+font-size:28px;
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+.hero-text p{
+line-height:1.8;
+color:#d1d5db;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 30px;
+background:#38bdf8;
+color:#000;
+font-weight:600;
+text-decoration:none;
+border-radius:8px;
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+line-height:1.9;
+color:#d1d5db;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill-card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-8px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-8px);
+}
+
+.project-card h3{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+.education-card{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+text-align:center;
+max-width:600px;
+margin:auto;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+color:#38bdf8;
+text-decoration:none;
+display:block;
+margin:10px;
+}
+
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+margin-top:50px;
+color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+.hero-text h2{
+font-size:22px;
+}
+
+.hero img{
+width:250px;
+height:250px;
+}
+
+nav{
+display:none;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Shreya Dubey</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#achievements">Achievements</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<img src="profile.jpg" alt="Shreya Dubey" id="profile-img" onerror="this.onerror=null;this.src='https://via.placeholder.com/320.png?text=Profile';">
+
+<div class="hero-text">
+
+<h1>Shreya Dubey</h1>
+
+<h2>Integrated M.Tech CSE Student</h2>
+
+<p>
+Aspiring Computer Science student with a strong foundation in
+Data Structures, Algorithms, Full-Stack Development, and AI/ML.
+Passionate about building innovative software solutions and
+solving real-world problems through technology.
+</p>
+
+<a href="resume.pdf" download class="btn" id="resume-btn">
+Download Resume
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<p>
+Hello! I'm Shreya Dubey, an Integrated M.Tech (CSE) student at
+NIET Greater Noida. I have a strong foundation in Data Structures,
+Algorithms, Full-Stack Development, and Artificial Intelligence.
+
+I enjoy building innovative software solutions, solving real-world
+problems, and continuously learning modern technologies. My goal
+is to become a skilled software engineer and contribute to impactful
+technology-driven projects.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill-card">Python</div>
+<div class="skill-card">Java</div>
+<div class="skill-card">C</div>
+<div class="skill-card">JavaScript</div>
+<div class="skill-card">HTML</div>
+<div class="skill-card">CSS</div>
+<div class="skill-card">React JS</div>
+<div class="skill-card">AI/ML</div>
+<div class="skill-card">DSA</div>
+<div class="skill-card">Full Stack Development</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Crowd Management System</h3>
+<p>
+AI/ML-based solution developed for Indian Railways to monitor crowd
+density, predict risk zones, and improve safety through intelligent
+real-time surveillance and decision-making.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Smart Inventory Management System</h3>
+<p>
+Full-stack application developed using HTML, CSS, JavaScript,
+and Python for automated inventory tracking and efficient
+stock management.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Network Traffic Analyzer</h3>
+<p>
+Java-based system built to capture and analyze packet data
+while visualizing network performance through structured XML data.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+
+<div class="education-card">
+
+<h3>Integrated M.Tech (Computer Science Engineering)</h3>
+
+<p>NIET Greater Noida</p>
+
+<p>2025 - 2030</p>
+
+<p>CGPA: 8.33</p>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2 class="section-title">Achievements</h2>
+
+<div class="project-card">
+
+<p>🏆 Participated in NIET X Hackathon 2025</p>
+<br>
+
+<p>🐍 Completed Python Training from Internshala</p>
+<br>
+
+<p>💡 Built AI/ML and Full-Stack Development Projects</p>
+<br>
+
+<p>📚 Strong Foundation in Data Structures & Algorithms</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<a href="mailto:dubeyshreya132005@gmail.com">
+📧 dubeyshreya132005@gmail.com
+</a>
+
+<a href="https://linkedin.com/in/shreya-dubey-9959a436a" target="_blank">
+💼 LinkedIn Profile
+</a>
+
+<a href="https://github.com/dubeyshreya132005-hue" target="_blank">
+💻 GitHub Profile
+</a>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Shreya Dubey | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
